@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>XuanGuang - 加密自焚终端</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <div class="sidebar">
+            <div class="brand">
+                <div class="logo">🔐</div>
+                <h2>XuanGuang</h2>
+            </div>
+            <div class="status-card">
+                <p class="status-item">🛡️ 防截屏保护：<span class="badge active">已开启</span></p>
+                <p class="status-item">🔒 加密算法：<span class="badge">AES-GCM</span></p>
+            </div>
+            <div class="settings">
+                <label>🔥 自焚倒计时：</label>
+                <select id="burn-timer">
+                    <option value="10">10 秒</option>
+                    <option value="30">30 秒</option>
+                    <option value="60">60 秒</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="chat-area">
+            <div class="chat-header">
+                <h3>🔒 密文传输通道 (内存无痕)</h3>
+            </div>
+            
+            <div class="message-container" id="msg-box">
+                </div>
+
+            <div class="input-panel">
+                <textarea id="text-input" placeholder="输入阅后即焚消息，按 Ctrl + Enter 发送..."></textarea>
+                <button id="send-btn">发送</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="initCrypto.js"></script>
+    <script src="burn.js"></script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "name": "xuanguang-app",
+  "version": "1.0.0",
+  "description": "XuanGuang - 加密自焚终端",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "devDependencies": {
+    "electron": "^30.0.0",
+    "electron-builder": "^24.13.3"
+  }
+}
